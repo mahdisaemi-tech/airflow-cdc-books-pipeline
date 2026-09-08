@@ -1,0 +1,28 @@
+# Airflow
+logs/
+plugins/
+__pycache__/
+*.pyc
+*.pyo
+
+# Docker
+postgres-data/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test outputs
+pipeline_test_output.json
+
+.env
+.venv/
+simple_auth_passwords.json
+.ruff_cache/
+simple_auth_passwords.example.json
